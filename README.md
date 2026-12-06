@@ -13,6 +13,16 @@ The system runs in production on a live YouTube channel. Content is in Hebrew.
 
 ---
 
+## Why I built this
+
+Turning a long video into short clips is slow, repetitive manual work: someone has to watch hours of footage,
+find the moments that matter and cut them. I noticed that almost any repetitive task like this can be automated.
+Instead of a person doing the editing, an agent can listen to the content the way a person would,
+recognize the moments worth keeping, and cut them.
+
+I started with livestreams, but the idea was never limited to them. The same approach works for podcasts and
+for anything that needs editing from long to short.
+
 ## How it works
 
 ```mermaid
